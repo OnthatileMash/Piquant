@@ -3,11 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Piquant Chilli Sauce offers handcrafted premium chilli sauces made in South Africa. Explore Pineapple Habanero, BBQ Sticky Wings, Spring Cayenne and Hot Honey Ranch.">
+    <meta name="description" content="Piquant Chilli Sauce offers handcrafted premium chilli sauces made in South Africa. Explore Pineapple Habanero, BBQ Sticky Wings, Spring Cayenne and Hot Honey Ranch">
     <meta name="author" content="Piquant Chilli Sauce">
     <meta name="theme-color" content="#7b1113">
     <title>Piquant Chilli Sauce | Crafted Heat, Curated Taste</title>
     <link rel="icon" href="Images/Logo/Fav Logo.jpg" type="image/jpeg">
+    <link rel="stylesheet" href="global.css">
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -63,7 +64,7 @@
                 <p>Crafted by Master Chef Vusi and the Piquant team.</p>
 
                 <div class="cta-group">
-                    <a href="#Cart.html" class="cta-main">Shop Now</a>
+                    <a href="Sauces.html#products" class="cta-main">Shop Now</a>
                     <a href="https://wa.me/+27693237625" class="cta-secondary" target="_blank" rel="noopener">Order Today</a>
                     <a href="Sauces.html" class="cta-secondary">View Range</a>
                 </div>
@@ -78,17 +79,17 @@
 
                     <div class="gallery-collage">
                         <div class="gallery-item item-large">
-                            <img src="Images/Piquant-Sauces/Sauce-Collection.jpg" alt="Piquant chilli sauce">
+                            <img src="Images/Piquant-Sauces/Sauce-Collection.png" alt="Piquant chilli sauce">
                             <div class="gallery-caption">Signature Sauce Range</div>
                         </div>
 
                         <div class="gallery-item">
-                            <img src="Images/Piquant-Moments/LDARD YEA/Mathibela-Expo.jpg" alt="Piquant event">
+                            <img src="Images/Piquant-Moments/ZENZELE-EP-2/Mathibela-ZPitch.jpg" alt="Piquant event">
                             <div class="gallery-caption">Brand Event</div>
                         </div>
 
                         <div class="gallery-item">
-                            <img src="Images/Piquant-Moments/LDARD YEA/Sauce-Expo.jpg" alt="Piquant chilli sauce bottle">
+                            <img src="Images/Piquant-Moments/ZENZELE-EP-2/Sauce-at-ZPitch.jpg" alt="Piquant chilli sauce bottle">
                             <div class="gallery-caption">Brand Expo</div>
                         </div>
 
@@ -103,7 +104,7 @@
                         </div>
 
                         <div class="gallery-item item-wide">
-                            <img src="Images/Piqaunt-Food/Boujie Burger.jpg" alt="Piquant catering event">
+                            <img src="Images/Piqaunt-Food/Boujie-Burger2.jpg" alt="Piquant catering event">
                             <div class="gallery-caption">Catering Service</div>
                         </div>
                     </div>
@@ -119,7 +120,7 @@
 
                 <div class="news-slider">
                     <div class="news-slide active">
-                        <div class="news-badge">NEW PRODUCT RANGE</div>
+                        <div class="news-badge">NEW PRODUCT RANCH</div>
                         <h3>Introducing Our New Condiment Sauces</h3>
                         <p>Piquant Chilli Sauce is expanding its catalogue with a brand-new condiment range designed to complement every South African meal.</p>
                         <div class="news-products">
@@ -153,8 +154,8 @@
                 </div>
 
                 <div class="news-controls">
-                    <button class="news-btn" id="prevNews" aria-label="Previous news slide">❮</button>
-                    <button class="news-btn" id="nextNews" aria-label="Next news slide">❯</button>
+                    <button type="button" class="news-btn" id="prevNews" aria-label="Previous news slide">❮</button>
+                    <button type="button" class="news-btn" id="nextNews" aria-label="Next news slide">❯</button>
                 </div>
             </div>
         </section>
@@ -253,8 +254,8 @@
                     </div>
 
                     <div class="slider-controls">
-                        <button id="prevCert" aria-label="Previous certificate">❮</button>
-                        <button id="nextCert" aria-label="Next certificate">❯</button>
+                        <button type="button" id="prevCert" aria-label="Previous certificate">❮</button>
+                        <button type="button" id="nextCert" aria-label="Next certificate">❯</button>
                     </div>
                 </div>
             </div>
@@ -398,7 +399,7 @@
                     <h2>Ready To Spice Up Your Next Meal?</h2>
                     <p>Let's create an flavourable together.</p>
 
-                    <a href="#Cart.html" class="cta-main">Shop Now</a>
+                    <a href="Sauces.html#products" class="cta-main">Shop Now</a>
                     <a href="https://wa.me/+27693237625" class="cta-secondary" target="_blank" rel="noopener">Order Today</a>
                     <a href="Sauces.html" class="cta-secondary">View Range</a>
                 </div>
@@ -425,7 +426,7 @@
                         <a href="Catering.html">Catering</a>
                         <a href="Merch.html">Merch</a>
                         <a href="About.html">About</a>
-                        <a href="#booking">Book Now</a>
+                        <a href="Catering.html#booking">Book Now</a>
                     </div>
 
                     <div class="footer-hours">
@@ -456,125 +457,7 @@
         <i class="fab fa-whatsapp"></i>
     </a>
 
-    <script>
-        document.addEventListener("DOMContentLoaded", () => {
-            const newsSlides = document.querySelectorAll(".news-slide");
-            const nextNewsBtn = document.getElementById("nextNews");
-            const prevNewsBtn = document.getElementById("prevNews");
-            let currentNewsSlide = 0;
-
-            function showNewsSlide(index) {
-                if (!newsSlides.length) 
-                    return;
-                newsSlides.forEach(slide => slide.classList.remove("active"));
-                newsSlides[index].classList.add("active");
-            }
-
-            if (newsSlides.length) {
-                showNewsSlide(currentNewsSlide);
-
-                if (nextNewsBtn) {
-                    nextNewsBtn.addEventListener("click", () => {
-                        currentNewsSlide = (currentNewsSlide + 1) % newsSlides.length;
-                        showNewsSlide(currentNewsSlide);
-                    });
-                }
-
-                if (prevNewsBtn) {
-                    prevNewsBtn.addEventListener("click", () => {
-                        currentNewsSlide = (currentNewsSlide - 1 + newsSlides.length) % newsSlides.length;
-                        showNewsSlide(currentNewsSlide);
-                    });
-                }
-
-                setInterval(() => {
-                    currentNewsSlide = (currentNewsSlide + 1) % newsSlides.length;
-                    showNewsSlide(currentNewsSlide);
-                }, 7000);
-            }
-
-            const header = document.getElementById("main-header");
-            const toggleBtn = document.getElementById("header-toggle");
-
-            function handleHeaderScroll() {
-                if (!header) return;
-                const isMobile = window.matchMedia("(max-width: 768px)").matches;
-                const threshold = isMobile ? 24 : 80;
-                if (window.scrollY > threshold) header.classList.add("minimized");
-                else header.classList.remove("minimized");
-            }
-
-            let ticking = false;
-            window.addEventListener("scroll", () => {
-                if (!ticking) {
-                    window.requestAnimationFrame(() => {
-                        handleHeaderScroll();
-                        ticking = false;
-                    });
-                    ticking = true;
-                }
-            }, { passive: true });
-
-            window.addEventListener("resize", handleHeaderScroll);
-            handleHeaderScroll();
-
-            if (toggleBtn && header) {
-                toggleBtn.addEventListener("click", (e) => {
-                    e.stopPropagation();
-                    header.classList.toggle("expanded");
-                    toggleBtn.setAttribute("aria-expanded", header.classList.contains("expanded") ? "true" : "false");
-                });
-            }
-
-            document.addEventListener("click", (e) => {
-                if (header && header.classList.contains("expanded") && !header.contains(e.target)) {
-                    header.classList.remove("expanded");
-                    if (toggleBtn) toggleBtn.setAttribute("aria-expanded", "false");
-                }
-            });
-
-            const navLinks = document.querySelectorAll(".nav-menu a");
-            navLinks.forEach(link => {
-                link.addEventListener("click", () => {
-                    if (header) header.classList.remove("expanded");
-                    if (toggleBtn) toggleBtn.setAttribute("aria-expanded", "false");
-                });
-            });
-
-            const certificateSlides = document.querySelectorAll(".certificate-slide");
-            const nextCertBtn = document.getElementById("nextCert");
-            const prevCertBtn = document.getElementById("prevCert");
-            let currentCertificateSlide = 0;
-
-            function showCertificateSlide(index) {
-                if (!certificateSlides.length) return;
-                certificateSlides.forEach(slide => slide.classList.remove("active"));
-                certificateSlides[index].classList.add("active");
-            }
-
-            if (certificateSlides.length) {
-                showCertificateSlide(currentCertificateSlide);
-
-                if (nextCertBtn) {
-                    nextCertBtn.addEventListener("click", () => {
-                        currentCertificateSlide = (currentCertificateSlide + 1) % certificateSlides.length;
-                        showCertificateSlide(currentCertificateSlide);
-                    });
-                }
-
-                if (prevCertBtn) {
-                    prevCertBtn.addEventListener("click", () => {
-                        currentCertificateSlide = (currentCertificateSlide - 1 + certificateSlides.length) % certificateSlides.length;
-                        showCertificateSlide(currentCertificateSlide);
-                    });
-                }
-
-                setInterval(() => {
-                    currentCertificateSlide = (currentCertificateSlide + 1) % certificateSlides.length;
-                    showCertificateSlide(currentCertificateSlide);
-                }, 6000);
-            }
-        });
-    </script>
+    <script src="global.js" defer></script>
+    <script src="index.js" defer></script>
 </body>
 </html>

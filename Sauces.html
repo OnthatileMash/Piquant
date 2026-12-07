@@ -8,11 +8,13 @@
     <meta name="theme-color" content="#7b1113">
     <title>Piquant Chilli Sauce | Crafted Heat, Curated Taste</title>
     <link rel="icon" href="Images/Logo/Fav Logo.jpg" type="image/jpeg">
+    <link rel="stylesheet" href="global.css">
     <link rel="stylesheet" href="Sauces.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
 </head>
 <body>
     <header class="header" id="main-header">
@@ -26,8 +28,8 @@
                 </div>
 
                 <ul class="nav-menu">
-                    <li><a href="index.html" class="active">Home</a></li>
-                    <li><a href="Sauces.html">Sauces</a></li>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="Sauces.html" class="active" aria-current="page">Sauces</a></li>
                     <li><a href="Catering.html">Catering</a></li>
                     <li><a href="Merch.html">Merch</a></li>
                     <li><a href="About.html">About</a></li>
@@ -66,14 +68,14 @@
                 <p>Crafted by Master Chef Vusi and the Piquant team.</p>
 
                 <div class="cta-group">
-                    <a href="#Cart.html" class="cta-main">Shop Now</a>
+                    <a href="#products" class="cta-main">Shop Now</a>
                     <a href="https://wa.me/+27693237625" class="cta-secondary" target="_blank" rel="noopener">Order Today</a>
                     <a href="Sauces.html" class="cta-secondary">View Range</a>
                 </div>
             </div>
         </section>
 
-        <section class="featured-products section-block">
+        <section id="products" class="featured-products section-block">
             <div class="container">
                 <div class="section-heading reveal">
                     <span>BEST SELLERS</span>
@@ -157,10 +159,10 @@
                             <img src="Images/Piquant-Sauces/BBQ-Sticky-Wings.png" alt="BBQ Sticky Wings bottle preview">
                         </div>
                         <div class="thumbnail-gallery" data-gallery>
-                            <button class="thumb-button" type="button" data-src="Images/BBQ-Sticky-Wings.png" data-alt="BBQ Sticky Wings bottle front">
+                            <button class="thumb-button" type="button" data-src="Images/Piquant-Sauces/BBQ-Sticky-Wings.png" data-alt="BBQ Sticky Wings bottle front">
                                 <img src="Images/Piquant-Sauces/BBQ-Sticky-Wings.png" alt="">
                             </button>
-                            <button class="thumb-button" type="button" data-src="Images/BBQ-Sticky-Wings-Label.jpg" data-alt="BBQ Sticky Wings label">
+                            <button class="thumb-button" type="button" data-src="Images/Piquant-Sauces/BBQ-Sticky-Wings-Label.jpg" data-alt="BBQ Sticky Wings label">
                                 <img src="Images/Piquant-Sauces/BBQ-Sticky-Wings-Label.jpg" alt="">
                             </button>
                         </div>
@@ -176,13 +178,13 @@
 
                         <div class="product-meta">
                             <div><strong>Volume</strong><span>125ml</span></div>
-                            <div><strong>Price</strong><span>R35.00</span></div>
+                            <div><strong>Price</strong><span>R40.00</span></div>
                             <div><strong>Heat Level</strong><span>🌶🌶🌶◯◯</span></div>
                         </div>
 
                         <div class="button-group">
                             <a href="https://wa.me/27693237625?text=Hello%20Piquant,%20I'd%20like%20to%20enquire%20about%20BBQ%20Sticky%20Wings." target="_blank" rel="noopener" class="primary-btn">WhatsApp Enquiry</a>
-                            <a href="Contact.html" class="secondary-btn">Contact Us</a>
+                            <a href="#contact" class="secondary-btn">Contact Us</a>
                         </div>
 
                         <div class="detail-cards">
@@ -208,10 +210,10 @@
                             <img src="Images/Piquant-Sauces/Pineapple-Habanero.png" alt="Pineapple Habanero bottle preview">
                         </div>
                         <div class="thumbnail-gallery" data-gallery>
-                            <button class="thumb-button" type="button" data-src="Images/Pineapple-Habanero.png" data-alt="Pineapple Habanero bottle front">
+                            <button class="thumb-button" type="button" data-src="Images/Piquant-Sauces/Pineapple-Habanero.png" data-alt="Pineapple Habanero bottle front">
                                 <img src="Images/Piquant-Sauces/Pineapple-Habanero.png" alt="">
                             </button>
-                            <button class="thumb-button" type="button" data-src="Images/Pineapple-Habanero-Label.png" data-alt="Pineapple Habanero label">
+                            <button class="thumb-button" type="button" data-src="Images/Piquant-Sauces/Pineapple-Habanero-Label.jpg" data-alt="Pineapple Habanero label">
                                 <img src="Images/Piquant-Sauces/Pineapple-Habanero-Label.jpg" alt="">
                             </button>
                         </div>
@@ -233,7 +235,7 @@
 
                         <div class="button-group">
                             <a href="https://wa.me/27693237625?text=Hello%20Piquant,%20I%20would%20like%20to%20know%20more%20about%20the%20Pineapple%20Habanero%20Sauce." target="_blank" rel="noopener" class="primary-btn">WhatsApp Enquiry</a>
-                            <a href="Contact.html" class="secondary-btn">Contact Us</a>
+                            <a href="#contact" class="secondary-btn">Contact Us</a>
                         </div>
 
                         <div class="detail-cards">
@@ -259,10 +261,10 @@
                             <img src="Images/Piquant-Sauces/Spring-Cayenne.png" alt="Spring Cayenne bottle preview">
                         </div>
                         <div class="thumbnail-gallery" data-gallery>
-                            <button class="thumb-button" type="button" data-src="Images/Spring-Cayenne.png" data-alt="Spring Cayenne bottle front">
+                            <button class="thumb-button" type="button" data-src="Images/Piquant-Sauces/Spring-Cayenne.png" data-alt="Spring Cayenne bottle front">
                                 <img src="Images/Piquant-Sauces/Spring-Cayenne.png" alt="">
                             </button>
-                            <button class="thumb-button" type="button" data-src="Images/Spring-Cayenne-Label.jpg" data-alt="Spring Cayenne label">
+                            <button class="thumb-button" type="button" data-src="Images/Piquant-Sauces/Spring-Cayenne-Label.jpg" data-alt="Spring Cayenne label">
                                 <img src="Images/Piquant-Sauces/Spring-Cayenne-Label.jpg" alt="">
                             </button>
                         </div>
@@ -278,13 +280,13 @@
 
                         <div class="product-meta">
                             <div><strong>Volume</strong><span>125ml</span></div>
-                            <div><strong>Price</strong><span>R35.00</span></div>
+                            <div><strong>Price</strong><span>R40.00</span></div>
                             <div><strong>Heat Level</strong><span>🌶🌶🌶🌶◯</span></div>
                         </div>
 
                         <div class="button-group">
                             <a href="https://wa.me/27693237625?text=Hello%20Piquant,%20I'd%20like%20to%20enquire%20about%20the%20Spring%20Cayenne%20Sauce." target="_blank" rel="noopener" class="primary-btn">WhatsApp Enquiry</a>
-                            <a href="Contact.html" class="secondary-btn">Contact Us</a>
+                            <a href="#contact" class="secondary-btn">Contact Us</a>
                         </div>
 
                         <div class="detail-cards">
@@ -310,10 +312,10 @@
                             <img src="Images/Piquant-Sauces/Hot-Honey-Ranch-Main.png" alt="Hot Honey Ranch bottle preview">
                         </div>
                         <div class="thumbnail-gallery" data-gallery>
-                            <button class="thumb-button" type="button" data-src="Images/Hot-Honey-Ranch.png" data-alt="Hot Honey Ranch bottle front">
+                            <button class="thumb-button" type="button" data-src="Images/Piquant-Sauces/Hot-Honey-Ranch-Main.png" data-alt="Hot Honey Ranch bottle front">
                                 <img src="Images/Piquant-Sauces/Hot-Honey-Ranch-Main.png" alt="">
                             </button>
-                            <button class="thumb-button" type="button" data-src="Images/Hot-Honey-Ranch-Label.jpg" data-alt="Hot Honey Ranch label">
+                            <button class="thumb-button" type="button" data-src="Images/Piquant-Sauces/Hot-Honey-Ranch-Label.jpg" data-alt="Hot Honey Ranch label">
                                 <img src="Images/Piquant-Sauces/Hot-Honey-Ranch-Label.jpg" alt="">
                             </button>
                         </div>
@@ -329,13 +331,13 @@
 
                         <div class="product-meta">
                             <div><strong>Volume</strong><span>125ml</span></div>
-                            <div><strong>Price</strong><span>R35.00</span></div>
+                            <div><strong>Price</strong><span>R40.00</span></div>
                             <div><strong>Heat Level</strong><span>🌶🌶🌶◯◯</span></div>
                         </div>
 
                         <div class="button-group">
                             <a href="https://wa.me/27693237625?text=Hello%20Piquant,%20I'd%20like%20to%20enquire%20about%20the%20Hot%20Honey%20Ranch." target="_blank" rel="noopener" class="primary-btn">WhatsApp Enquiry</a>
-                            <a href="Contact.html" class="secondary-btn">Contact Us</a>
+                            <a href="#contact" class="secondary-btn">Contact Us</a>
                         </div>
 
                         <div class="detail-cards">
@@ -469,7 +471,7 @@
 
                     <p>Let's create an flavourable together.</p>
 
-                    <a href="#Cart.html" class="cta-main">Shop Now</a>
+                    <a href="#products" class="cta-main">Shop Now</a>
                     <a href="https://wa.me/+27693237625" class="cta-secondary" target="_blank" rel="noopener">Order Today</a>
                     <a href="Sauces.html" class="cta-secondary">View Range</a>
                 </div>
@@ -496,7 +498,7 @@
                         <a href="Catering.html">Catering</a>
                         <a href="Merch.html">Merch</a>
                         <a href="About.html">About</a>
-                        <a href="#booking">Book Now</a>
+                        <a href="Catering.html#booking">Book Now</a>
                     </div>
 
                     <div class="footer-hours">
@@ -528,6 +530,7 @@
 
     <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top">↑</button>
 
-    <script src="Sauces.js" defer> </script>
+    <script src="global.js" defer></script>
+    <script src="Sauces.js" defer></script>
 </body>
 </html>
